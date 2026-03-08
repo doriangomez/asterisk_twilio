@@ -1,0 +1,17 @@
+; OPCIONAL - No usado en la entrega principal.
+; pjsip_wizard reduce lineas, pero para troubleshooting de trunks
+; suele ser mas claro mantener pjsip.conf tradicional.
+
+[twilio-trunk](+type=wizard)
+accepts_auth=no
+accepts_registrations=no
+sends_auth=no
+sends_registrations=no
+endpoint/context=from-twilio
+endpoint/disallow=all
+endpoint/allow=ulaw,alaw
+endpoint/direct_media=no
+endpoint/rtp_symmetric=yes
+endpoint/force_rport=yes
+endpoint/rewrite_contact=yes
+aor/contact=sip:REEMPLAZAR_TRUNK_TERMINATION_URI.pstn.twilio.com
