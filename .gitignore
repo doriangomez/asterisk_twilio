@@ -1,0 +1,6 @@
+# Variables con datos sensibles
+vars.env
+
+# Backups locales
+*.bak
+*.bak.*

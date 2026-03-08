@@ -1,0 +1,12 @@
+# Variables a personalizar - copiar a vars.env y ajustar
+# NO subir vars.env a control de versiones (contiene datos sensibles)
+
+TU_IP_PUBLICA=203.0.113.50
+TU_FQDN=asterisk.midominio.com
+TU_TRUNK_SID=TRxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+TU_TERMINATION_URI=miempresa.pstn.twilio.com
+TU_DID=+573001234567
+TU_PAIS=CO
+
+# Para extensión 1001 (pjsip.conf)
+EXTENSION_1001_PASSWORD=tu_password_seguro
