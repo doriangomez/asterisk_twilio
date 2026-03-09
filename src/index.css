@@ -1,0 +1,15 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: #f5f6f8;
+  color: #1a1d23;
+}
+
+#root {
+  min-height: 100vh;
+  padding: 1.5rem;
+}
